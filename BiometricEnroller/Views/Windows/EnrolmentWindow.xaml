@@ -1,0 +1,52 @@
+﻿<Window x:Class="BiometricEnroller.Views.Windows.EnrolmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BiometricEnroller.Views.Windows"
+        mc:Ignorable="d"
+        Title="EnrolmentWindow"  >
+    <StackPanel Orientation="Horizontal">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Background="LightGray" Grid.Column="0">
+                <Border Background="White" Margin="10" CornerRadius="6" BorderBrush="Gray" BorderThickness="2">
+                    <StackPanel Margin="30" Width="200"  Height="300">
+                        <Image Source="{Binding Fingerprint1}" />
+                    </StackPanel>
+                </Border>
+                <Label FontWeight="Bold" Content="Reading 1" HorizontalAlignment="Center" />
+            </StackPanel>
+            <StackPanel Background="LightGray" Grid.Column="1">
+                <Border Background="White" Margin="10" CornerRadius="6" BorderBrush="Gray" BorderThickness="2">
+                    <StackPanel Margin="30" Width="200"  Height="300">
+                        <Image Source="{Binding Fingerprint2}" />
+                    </StackPanel>
+                </Border>
+                <Label FontWeight="Bold" Content="Reading 2" HorizontalAlignment="Center" />
+            </StackPanel>
+            <StackPanel Background="LightGray" Grid.Column="2">
+                <Border Background="White" Margin="10" CornerRadius="6" BorderBrush="Gray" BorderThickness="2">
+                    <StackPanel Margin="30" Width="200"  Height="300">
+                        <Image Source="{Binding Fingerprint3}" />
+                    </StackPanel>
+                </Border>
+                <Label FontWeight="Bold" Content="Reading 3" HorizontalAlignment="Center" />
+            </StackPanel>
+            <StackPanel Background="LightGray"  Grid.Column="3">
+                <Border Background="White" Margin="20" CornerRadius="6" BorderBrush="Gray" BorderThickness="2">
+                    <Grid>
+                        <ProgressBar Width="50" Margin="10" Height="300"  Minimum="0" Maximum="100" Value="{Binding Quality}" Orientation="Vertical"/>
+                        <TextBlock Text="{Binding Quality}" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                    </Grid>
+                </Border>
+                <Label HorizontalAlignment="Center" Content="Quality" FontWeight="Bold" />
+            </StackPanel>
+        </Grid>
+    </StackPanel>
+</Window>

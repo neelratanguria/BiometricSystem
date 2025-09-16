@@ -1,0 +1,96 @@
+﻿<UserControl x:Class="BiometricEnroller.Views.EnrolmentView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:BiometricEnroller.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <StackPanel>
+        <Button Command="{Binding GoBackCommand}" Content="Back" Width="40" Margin="10" HorizontalAlignment="Left"/>
+        <Grid>
+        <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="4*"/>
+        </Grid.RowDefinitions>
+            <Button Height="25" Width="200" Margin="100, 10, 100, 10" Content="Connect to Device" Command="{Binding ConnectCommand}"/>
+            <Button Height="25" Width="200" Margin="100, 10, 100, 10"  IsEnabled="{Binding CanEnrol}" Content="Enrol" Grid.Row="1" Command="{Binding EnrolCommand}"/>
+        <Grid Grid.Row="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel IsEnabled="{Binding IsConnected}" Margin="10" >
+                <Label HorizontalAlignment="Center" FontWeight="DemiBold" Content="Left Hand" />
+                <ItemsControl HorizontalAlignment="Center"  ItemsSource="{Binding LeftHand}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border x:Name="LeftEnrolment" ToolTip="{Binding QualityStr}" Margin="5" CornerRadius="6" BorderBrush="DarkGray"  BorderThickness="1">
+                                <StackPanel Width="50">
+                                    <Label Content="{Binding BodyPartDescription}" HorizontalAlignment="Center"/>
+                                    <CheckBox Margin="1" HorizontalAlignment="Center" IsChecked="{Binding IsSelected}"/>
+                                </StackPanel>
+                            </Border>
+                            <DataTemplate.Triggers>
+                                <DataTrigger Binding="{Binding IsEnrolled}" Value="True">
+                                    <Setter Property="Background" TargetName="LeftEnrolment" Value="LightGreen">
+                                    </Setter>
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding IsEnrolled}" Value="False">
+                                    <Setter Property="Background" TargetName="LeftEnrolment" Value="LightGray">
+                                    </Setter>
+                                </DataTrigger>
+                            </DataTemplate.Triggers>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Image Source="/Images/LeftHand.png" Width="85"
+       Height="145" RenderOptions.BitmapScalingMode="HighQuality"/>
+            </StackPanel>
+            <StackPanel IsEnabled="{Binding IsConnected}" Margin="10" Grid.Column="1">
+                <Label HorizontalAlignment="Center" FontWeight="DemiBold" Content="Right Hand" Grid.Row="3"/>
+                <ItemsControl HorizontalAlignment="Center" Grid.Row="3" ItemsSource="{Binding RightHand}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border x:Name="RightEnrolment" Margin="5" ToolTip="{Binding QualityStr}" CornerRadius="6" BorderBrush="DarkGray"  BorderThickness="1">
+                                <StackPanel Width="50">
+                                    <Label Content="{Binding BodyPartDescription}" HorizontalAlignment="Center"/>
+                                    <CheckBox Margin="1" HorizontalAlignment="Center" IsChecked="{Binding IsSelected}"/>
+                                </StackPanel>
+                            </Border>
+                            <DataTemplate.Triggers>
+                                <DataTrigger Binding="{Binding IsEnrolled}" Value="True">
+                                    <Setter Property="Background" TargetName="RightEnrolment" Value="LightGreen">
+                                    </Setter>
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding IsEnrolled}" Value="False">
+                                    <Setter Property="Background" TargetName="RightEnrolment" Value="LightGray">
+                                    </Setter>
+                                </DataTrigger>
+                            </DataTemplate.Triggers>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Image Source="/Images/RightHand.png" Width="85"
+       Height="145" RenderOptions.BitmapScalingMode="HighQuality"  />
+            </StackPanel>
+        </Grid>
+        <Image Source="{Binding FingerprintImg}"  Grid.Column="1" />
+    </Grid>
+    </StackPanel>
+</UserControl>

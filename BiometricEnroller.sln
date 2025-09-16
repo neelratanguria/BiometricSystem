@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32811.315
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BiometricEnroller", "BiometricEnroller\BiometricEnroller.csproj", "{CA71E69F-F088-42DD-8B04-FE72E387F1BB}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "BiometricEnrollerInstaller", "BiometricEnrollerInstaller\BiometricEnrollerInstaller.vdproj", "{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|ARM = Debug|ARM
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|ARM = Release|ARM
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|ARM.ActiveCfg = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|ARM.Build.0 = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|x64.Build.0 = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Debug|x86.Build.0 = Debug|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|ARM.ActiveCfg = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|ARM.Build.0 = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|ARM64.Build.0 = Release|Any CPU
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|x64.ActiveCfg = Release|x64
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|x64.Build.0 = Release|x64
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|x86.ActiveCfg = Release|x86
+		{CA71E69F-F088-42DD-8B04-FE72E387F1BB}.Release|x86.Build.0 = Release|x86
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Debug|Any CPU.ActiveCfg = Debug
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Debug|ARM.ActiveCfg = Debug
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Debug|ARM64.ActiveCfg = Debug
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Debug|x64.ActiveCfg = Debug
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Debug|x86.ActiveCfg = Debug
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Release|Any CPU.ActiveCfg = Release
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Release|ARM.ActiveCfg = Release
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Release|ARM64.ActiveCfg = Release
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Release|x64.ActiveCfg = Release
+		{DE4D8EE3-BD69-4AD2-A086-39EF20FF0E06}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8F4D08C-2685-4B10-82CB-45DB0A7A3B61}
+	EndGlobalSection
+EndGlobal
